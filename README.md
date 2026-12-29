@@ -10,13 +10,11 @@
 
 **Focus:** `AI Product Lead` - `AI Product Manager` - `AI Platform PM` - `Technical Product Owner`
 
-I'm an AI Product Lead who builds AI platforms and AI agents with an eval-first approach. An agent or model change ships only after it passes evals, a human approval gate and a verification gate. At Green SM, an enterprise EV mobility platform in 9 markets with 16M monthly active ride-hailing users, I lead product for the agentic operations platform, the model gateway and shared AI services.
+AI Product Lead. Builds AI platforms and agentic workflows where every agent or model change passes LLM evaluation, a human approval gate and a verification gate before release. At Green SM, an enterprise EV mobility platform in 9 markets with 16M monthly active ride-hailing users, leads product for the agentic operations platform, the model gateway and shared AI services.
 
-I have seven years in product across fintech, payments, insurance and consumer products. Before Green SM, I led an emergency PCI payment gateway cutover across 3 live platforms at a US insurer.
+Seven years in product across fintech, payments, insurance and consumer products. Before Green SM, led an emergency PCI payment gateway cutover across 3 live platforms at a US insurer.
 
-### Numbers worth quoting
-
-*Green SM platform results. Some predate my start and are the baseline I build on.*
+### Green SM platform results
 
 - **7 AI platforms** and 7 application teams on shared AI services
 - **207 ms to 7 ms** pickup ETA latency
