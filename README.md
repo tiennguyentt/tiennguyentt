@@ -14,9 +14,9 @@ Eval-first AI platforms, AI agents, agent orchestration, fintech payments.
 
 AI Product Lead with seven years in product across fintech, payments, insurance and consumer products. I build AI platforms and agentic workflows with an eval-first approach: an agent or model change ships only after it passes LLM evaluation, a human approval gate and a verification gate. At Green SM, an enterprise EV mobility platform in 9 markets, I led product for an agentic operations platform, a model gateway with fail-closed data rules, and AI services for the payment, dispatch and fraud domains. Before that, I led an emergency PCI payment gateway cutover across three live platforms.
 
-I am Lead Product Owner, AI Platforms & Agent Orchestration at Green SM, an enterprise EV mobility platform in 9 markets with 16M monthly active ride-hailing users.
+I am currently Lead Product Owner, AI Platforms & Agent Orchestration at Green SM, which has 16M monthly active ride-hailing users.
 
-Targeting AI Product Lead, AI Product Manager, AI Platform PM, and Technical Product Owner roles where the work is eval-first AI platforms, AI agents, agent orchestration, and fintech payments.
+Targeting AI Product Lead, AI Product Manager, AI Platform PM and Technical Product Owner roles in AI platforms, AI agents, agent orchestration and fintech payments.
 
 See [tiennguyentt.github.io](https://tiennguyentt.github.io/) for case studies and live demos.
 
